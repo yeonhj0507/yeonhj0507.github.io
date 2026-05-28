@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>연현중 (Hyeonjung Yeon) - Academic CV</title>
+<style>
+    /* Reset & Core Premium Variables */
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+    
+    :root {
+        --primary-color: #1e293b; /* Sleek slate grey */
+        --accent-color: #2563eb;  /* Deep academic blue */
+        --text-color: #0f172a;    /* Crisp dark charcoal */
+        --text-muted: #475569;   /* Muted grey for descriptions */
+        --bg-color: #f8fafc;     /* Soft canvas background for web */
+        --card-bg: #ffffff;
+    }
+
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Malgun Gothic", serif;
+        font-size: 10.5pt;
+        line-height: 1.5;
+        color: var(--text-color);
+        background-color: var(--bg-color);
+        padding: 40px 20px;
+    }
+
+    /* CV Container matching professional proportions */
+    .cv-container {
+        max-width: 800px;
+        margin: 0 auto;
+        background: var(--card-bg);
+        padding: 45px 50px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        border-radius: 8px;
+    }
+
+    /* Header Section */
+    .header {
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .name-container {
+        margin-bottom: 6px;
+    }
+
+    .name-ko {
+        font-size: 22pt;
+        font-weight: 800;
+        color: var(--primary-color);
+        letter-spacing: -0.5px;
+    }
+
+    .name-en {
+        font-size: 14pt;
+        font-weight: 400;
+        color: var(--text-muted);
+        margin-left: 10px;
+    }
+
+    .contact-info {
+        font-size: 9.5pt;
+        color: var(--text-muted);
+        display: block;
+        margin-top: 5px;
+    }
+
+    .contact-info a {
+        color: var(--accent-color);
+        text-decoration: none;
+        margin: 0 6px;
+        font-weight: 500;
+    }
+
+    .contact-info a:hover {
+        text-decoration: underline;
+    }
+
+    /* Section Architecture */
+    .section {
+        margin-bottom: 22px;
+    }
+
+    .section-title {
+        font-size: 12pt;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: var(--primary-color);
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 4px;
+        margin-bottom: 12px;
+        letter-spacing: 0.5px;
+    }
+
+    /* Entry Layout for perfect alignment */
+    .entry {
+        margin-bottom: 12px;
+    }
+
+    .entry-header {
+        display: table;
+        width: 100%;
+        margin-bottom: 2px;
+    }
+
+    .entry-title {
+        display: table-cell;
+        text-align: left;
+        font-weight: 700;
+        color: #000000;
+    }
+
+    .entry-date {
+        display: table-cell;
+        text-align: right;
+        color: var(--text-muted);
+        font-size: 9.5pt;
+        font-weight: 500;
+    }
+
+    .entry-subtitle {
+        font-style: italic;
+        color: var(--text-muted);
+        font-size: 10pt;
+        margin-bottom: 4px;
+    }
+
+    /* Lists and Details */
+    ul {
+        margin: 0;
+        padding-left: 18px;
+    }
+
+    li {
+        margin-bottom: 4px;
+        color: var(--text-color);
+        text-align: justify;
+    }
+
+    li strong {
+        color: #000000;
+    }
+
+    /* Skills Table Architecture */
+    .skills-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 5px;
+    }
+
+    .skills-table td {
+        padding: 4px 0;
+        vertical-align: top;
+    }
+
+    .skills-table .label {
+        font-weight: 700;
+        color: var(--primary-color);
+        width: 25%;
+    }
+
+    .skills-table .detail {
+        color: var(--text-color);
+        width: 75%;
+    }
+
+    /* Strict Print Formatting (Ctrl + P -> Save as PDF optimization) */
+    @media print {
+        @page {
+            size: A4;
+            margin: 12mm 12mm;
+        }
+        body {
+            background-color: #ffffff;
+            padding: 0;
+            font-size: 10pt;
+        }
+        .cv-container {
+            width: 100%;
+            max-width: 100%;
+            box-shadow: none;
+            padding: 0;
+            margin: 0;
+            border-radius: 0;
+        }
+        .section-title {
+            border-bottom: 1.5px solid #111111;
+        }
+        .contact-info a {
+            color: #111111;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="cv-container">
+    <div class="header">
+        <div class="name-container">
+            <span class="name-ko">연현중</span>
+            <span class="name-en">(Hyeonjung Yeon)</span>
+        </div>
+        <div class="contact-info">
+            <span>고려대학교 산업경영공학부</span> | 
+            <span>+82 10-2960-0446</span> | 
+            <a href="mailto:yeonhj0507@korea.ac.kr">yeonhj0507@korea.ac.kr</a> | 
+            <a href="https://github.com/yeonhj0507" target="_blank">github.com/yeonhj0507</a>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Education</div>
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">Korea University</div>
+                <div class="entry-date">Mar. 2024 &ndash; Present</div>
+            </div>
+            <div class="entry-subtitle">B.S. in Industrial and Management Engineering (Junior, 3rd Year) / Double Major: Linguistics</div>
+        </div>
+        <div class="entry" style="margin-top: -4px;">
+            <div class="entry-header">
+                <div class="entry-title" style="font-weight: normal; color: var(--text-muted); font-size: 10pt;">KyungHee High School</div>
+                <div class="entry-date" style="font-weight: normal; font-size: 9.5pt;">Mar. 2021 &ndash; Feb. 2024</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Honors & Awards</div>
+        
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">Minister's Award (Grand Prize / 대상)</div>
+                <div class="entry-date">Ministry of Education, Republic of Korea</div>
+            </div>
+            <ul>
+                <li>Awarded as Head of Operations at 'TeamCodeBridge' for managing curriculum deployment in national programming outreach.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">LG Aimers AI Competition (8th Cohort) -- 14th Place (Finalist)</div>
+                <div class="entry-date">LG AI Research</div>
+            </div>
+            <ul>
+                <li>Designed predictive pipelines and analyzed vLLM quantization optimization.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">Edge AI Hackathon -- Finalist</div>
+                <div class="entry-date">National Competition</div>
+            </div>
+            <ul>
+                <li>Head Developer in Team PaperClip, an on-device e-mail writing assistant AI agent.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">KMAC Management Consulting Competition -- Participation Prize</div>
+                <div class="entry-date">KMAC</div>
+            </div>
+            <ul>
+                <li>Proposed an ontology-based modeling framework to restructure non-subject academic platforms and optimize semantic data relations.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Research Experience</div>
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">Institute for Language and Information, Korea University</div>
+                <div class="entry-date">June. 2025 &ndash; Present</div>
+            </div>
+            <div class="entry-subtitle">Undergraduate Research Assistant (Advisor: Prof. Sanghoun Song)</div>
+            <ul>
+                <li>Proposing a specialized Korean tokenizer architecture optimized for the mathematics domain to enhance data processing efficiency.</li>
+                <li>Establishing comprehensive performance evaluation methodologies for mixed formula-text corpora and validating tokenization reliability in downstream tasks.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Projects</div>
+        
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">yeonLang: A Hand-written Korean Toy Programming Language</div>
+                <div class="entry-date">Personal Project</div>
+            </div>
+            <ul>
+                <li>Ported core compiler components into Python based on <i>Writing An Interpreter In Go</i> to design an independent Korean language.</li>
+                <li>Built the entire pipeline completely from scratch without external parser libraries, covering Lexer, Parser, AST, and Evaluator.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">Head Problem Setter & Systems Builder, SKY IE Academic Exchange</div>
+                <div class="entry-date">Joint Initiative</div>
+            </div>
+            <ul>
+                <li>Overseeing the entire algorithm problem creation pipeline and directing rigorous logical verification for the SNU-KU-Yonsei academic exchange.</li>
+                <li>Independently architected and deployed an automated evaluation pipeline and real-time leaderboard system utilizing Codabench to ensure operational autonomy and test-case reliability.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Skills & Academic Self-Study</div>
+        <table class="skills-table">
+            <tr>
+                <td class="label">Core Languages</td>
+                <td class="detail">Python, JavaScript/TypeScript (Fluent)</td>
+            </tr>
+            <tr>
+                <td class="label">Other Languages</td>
+                <td class="detail">Java (Intermediate), Scala, C/C++ (Basic)</td>
+            </tr>
+            <tr>
+                <td class="label">Domain Context</td>
+                <td class="detail">LLM Quantization, Operations Research, Time-Series Analysis</td>
+            </tr>
+            <tr>
+                <td class="label">Tools & Frameworks</td>
+                <td class="detail">Git, Linux environment, PyTorch</td>
+            </tr>
+            <tr>
+                <td class="label">Academic Self-Study</td>
+                <td class="detail">Coursera KAIST -- Principles of Programming Languages (using Scala)</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Extra-Curricular Activities</div>
+        
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">TeamCodeBridge (Non-Profit Educational Organization)</div>
+                <div class="entry-date">May. 2025 &ndash; Present</div>
+            </div>
+            <div class="entry-subtitle">Head of Operations (운영지원팀장)</div>
+            <ul>
+                <li>Managed organization-wide educational infrastructure and logistics to lower barriers to digital literacy.</li>
+                <li>Spearheaded operational efficiency, directly driving the team to achieve the Grand Prize (Minister's Award).</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">WeTIE (Academic Society of Industrial & Management Engineering)</div>
+                <div class="entry-date">Mar. 2026 &ndash; Present</div>
+            </div>
+            <div class="entry-subtitle">17th President</div>
+            <ul>
+                <li>Budgeted and executed data science and industrial system optimization curriculums for undergraduate members.</li>
+                <li>Serving as Head Organizer for the '2026 WeTIE High School Academic Camp' to promote foundational engineering methodologies.</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
